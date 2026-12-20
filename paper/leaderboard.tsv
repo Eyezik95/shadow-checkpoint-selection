@@ -1,0 +1,23 @@
+paper	venue	year	dataset	own_ber	best_other_ber	best_other_method	source	table	note	checked
+scGAN	ICCV	2017	SBU	9.1	11.0	StackedCNN	openaccess.thecvf.com ICCV2017 Nguyen	Table 1		yes
+ST-CGAN	CVPR	2018	SBU	8.14	9.1	scGAN	openaccess.thecvf.com CVPR2018 Wang; arXiv 1712.02478	Table 5 (SBU-trained)		yes
+ST-CGAN	CVPR	2018	ISTD	3.85	4.7	scGAN	openaccess.thecvf.com CVPR2018 Wang; arXiv 1712.02478	Table 4 (ISTD-trained)	competitors retrained by authors on ISTD	yes
+DSC	CVPR	2018	SBU	5.59	7.25	SRM (retrained)	openaccess.thecvf.com CVPR2018 Hu	Table 1	CRF; best shadow-specific competitor scGAN 9.10	yes
+BDRAR	ECCV	2018	SBU	3.64	5.59	DSC	openaccess.thecvf.com ECCV2018 Zhu	Table 1	CRF	yes
+A+D Net	ECCV	2018	SBU	5.4	5.6	DSC	openaccess.thecvf.com ECCV2018 Le	Table 1	no CRF	yes
+DSD	CVPR	2019	SBU	3.45	3.64	BDRAR	openaccess.thecvf.com CVPR2019 Zheng	Table 1	CRF	yes
+DSD	CVPR	2019	ISTD	2.17	2.69	BDRAR (retrained)	openaccess.thecvf.com CVPR2019 Zheng	Table 1	CRF	yes
+MTMT-Net	CVPR	2020	SBU	3.15	3.45	DSD	openaccess.thecvf.com CVPR2020 Chen	Table 1	CRF; extra unlabelled data; w/o CRF also 3.15	yes
+MTMT-Net	CVPR	2020	ISTD	1.72	1.85	EGNet (retrained)	openaccess.thecvf.com CVPR2020 Chen	Table 1	CRF; w/o CRF 1.77; best shadow-specific competitor DSD 2.17	yes
+FDRNet	ICCV	2021	SBU	3.04	3.15	MTMT-Net	openaccess.thecvf.com ICCV2021 Zhu	Table 2	CRF	yes
+FDRNet	ICCV	2021	ISTD	1.55	1.72	MTMT-Net	openaccess.thecvf.com ICCV2021 Zhu	Table 2	CRF	yes
+SDCM	ACM MM	2022	SBU	2.94	2.98	RCMPNet	author copy xueyangfu.github.io	Table 1	CRF; w/o CRF 3.02	yes
+SDCM	ACM MM	2022	ISTD	1.44	1.55	FDRNet	author copy xueyangfu.github.io	Table 1	CRF; w/o CRF 1.41	yes
+SDDNet	ACM MM	2023	SBU	2.94	2.94	CM-Net (SDCM)	arXiv 2308.08935	Table 1	claims equal BER on SBU	yes
+SDDNet	ACM MM	2023	ISTD	1.27	1.44	CM-Net (SDCM)	arXiv 2308.08935	Table 1	CRF	yes
+SILT	ICCV	2023	ISTD	1.16	1.41	SDCM	arXiv 2308.12064; CVF ICCV2023	Table 1	PVT v2-B5 headline; SBU column is relabelled SBU-TestNew, not used	yes
+SAM-Adapter	ICCVW	2023	ISTD	1.43	1.55	FDRNet	arXiv 2304.09148; CVF ICCVW2023	Table 2		yes
+AdapterShadow	arXiv	2023	SBU	2.75	2.87	SARA	arXiv 2311.08891	Table I	no CRF	yes
+AdapterShadow	arXiv	2023	ISTD	0.86	1.01	RMLANet	arXiv 2311.08891	Table I	no CRF	yes
+SwinShadow	arXiv	2024	SBU	2.78	2.94	SDCM	arXiv 2408.03521	Table 1	CRF; on ISTD its 1.22 is not best (RMLANet 1.01), no ISTD claim	yes
+TICA	arXiv	2024	ISTD	1.17	1.55	FDRNet	arXiv 2410.07695	Table 3	HRNet-18; test-time adaptation; no SBU claim (all variants worse than FDRNet)	yes

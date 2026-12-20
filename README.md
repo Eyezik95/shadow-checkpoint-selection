@@ -28,6 +28,7 @@ Every number in the paper is produced from the files in this repository by `code
 | `results/fdrnet_failed/` | Record of a first seed-0 attempt that ran out of GPU memory (not used) |
 | `results/sbu_*` | SBU counts and analyses on the original and relabelled labels |
 | `logs/` | Training and evaluation logs |
+| `paper/leaderboard.tsv` | Published ISTD and SBU BERs of each method and the best other method in its own table, with source and table, read by `code/leaderboard_analysis.py` and `code/rank_intervals.py` |
 | `paper/audit_verified.md` | The checkpoint-selection audit of published detectors, with file and line references |
 
 ## Reproducing

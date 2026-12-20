@@ -16,6 +16,7 @@ code/upstream/
 paper/*
 !paper/audit_verified.md
 !paper/numbers.tsv
+!paper/leaderboard.tsv
 !paper/figures/
 paper/figures/*
 !paper/figures/fig_fdrnet_epochs.pdf
