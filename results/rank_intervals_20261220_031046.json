@@ -1,0 +1,1448 @@
+{
+ "experiment": "rank_intervals",
+ "created": "20261220_031046",
+ "config": {
+  "input": "paper/leaderboard.tsv (checked rows; each method's BER from its own paper)",
+  "mdd_source": "mdd_analysis_20261127_025351.json",
+  "draws": 20000,
+  "seed": 20261220,
+  "recent_from_year": 2019,
+  "rank": "1 = lowest BER; 95% interval = 2.5th-97.5th percentile of simulated ranks",
+  "caveat": "published numbers come from different papers' evaluation code; noise measured on our runs"
+ },
+ "results": {
+  "ISTD|all|seed_abs": {
+   "n_methods": 10,
+   "n_tiers": 4,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.1677,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 3,
+     "p_rank1": 0.8127,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.1677,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.0842,
+     "tier": 1
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.1677,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.0733,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.1677,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 7,
+     "p_rank1": 0.0244,
+     "tier": 1
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.1677,
+     "published_rank": 5,
+     "rank_lo": 2,
+     "rank_hi": 8,
+     "p_rank1": 0.0026,
+     "tier": 2
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.1677,
+     "published_rank": 6,
+     "rank_lo": 2,
+     "rank_hi": 8,
+     "p_rank1": 0.0026,
+     "tier": 2
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.1677,
+     "published_rank": 7,
+     "rank_lo": 3,
+     "rank_hi": 8,
+     "p_rank1": 0.0003,
+     "tier": 2
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.1677,
+     "published_rank": 8,
+     "rank_lo": 5,
+     "rank_hi": 9,
+     "p_rank1": 0.0001,
+     "tier": 2
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.1677,
+     "published_rank": 9,
+     "rank_lo": 8,
+     "rank_hi": 9,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 3.85,
+     "sigma": 0.1677,
+     "published_rank": 10,
+     "rank_lo": 10,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 4
+    }
+   ],
+   "n_rank_interval_width_ge3": 8,
+   "top_set": [
+    "AdapterShadow",
+    "SILT",
+    "TICA"
+   ],
+   "top_p_rank1": 0.8127,
+   "top_tier_size": 4
+  },
+  "ISTD|all|seed_rel": {
+   "n_methods": 10,
+   "n_tiers": 6,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.0563,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 1,
+     "p_rank1": 0.9984,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.0759,
+     "published_rank": 2,
+     "rank_lo": 2,
+     "rank_hi": 4,
+     "p_rank1": 0.0007,
+     "tier": 2
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.0766,
+     "published_rank": 3,
+     "rank_lo": 2,
+     "rank_hi": 4,
+     "p_rank1": 0.0008,
+     "tier": 2
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.0831,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 6,
+     "p_rank1": 0.0,
+     "tier": 2
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.0936,
+     "published_rank": 5,
+     "rank_lo": 4,
+     "rank_hi": 7,
+     "p_rank1": 0.0001,
+     "tier": 3
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.0943,
+     "published_rank": 6,
+     "rank_lo": 4,
+     "rank_hi": 7,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.1015,
+     "published_rank": 7,
+     "rank_lo": 5,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.1126,
+     "published_rank": 8,
+     "rank_lo": 6,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.142,
+     "published_rank": 9,
+     "rank_lo": 9,
+     "rank_hi": 9,
+     "p_rank1": 0.0,
+     "tier": 5
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 3.85,
+     "sigma": 0.252,
+     "published_rank": 10,
+     "rank_lo": 10,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 6
+    }
+   ],
+   "n_rank_interval_width_ge3": 7,
+   "top_set": [
+    "AdapterShadow"
+   ],
+   "top_p_rank1": 0.9984,
+   "top_tier_size": 1
+  },
+  "ISTD|all|beyond": {
+   "n_methods": 10,
+   "n_tiers": 3,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.3722,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.4617,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.3722,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.1573,
+     "tier": 1
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.3722,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.1572,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.3722,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.1,
+     "tier": 1
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.3722,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 9,
+     "p_rank1": 0.0446,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.3722,
+     "published_rank": 6,
+     "rank_lo": 1,
+     "rank_hi": 9,
+     "p_rank1": 0.0447,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.3722,
+     "published_rank": 7,
+     "rank_lo": 1,
+     "rank_hi": 9,
+     "p_rank1": 0.0257,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.3722,
+     "published_rank": 8,
+     "rank_lo": 2,
+     "rank_hi": 9,
+     "p_rank1": 0.0087,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.3722,
+     "published_rank": 9,
+     "rank_lo": 5,
+     "rank_hi": 9,
+     "p_rank1": 0.0001,
+     "tier": 2
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 3.85,
+     "sigma": 0.3722,
+     "published_rank": 10,
+     "rank_lo": 10,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 3
+    }
+   ],
+   "n_rank_interval_width_ge3": 9,
+   "top_set": [
+    "AdapterShadow",
+    "SILT",
+    "TICA",
+    "SDDNet",
+    "SAM-Adapter",
+    "SDCM",
+    "FDRNet"
+   ],
+   "top_p_rank1": 0.4617,
+   "top_tier_size": 8
+  },
+  "ISTD|recent|seed_abs": {
+   "n_methods": 9,
+   "n_tiers": 3,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.1677,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 3,
+     "p_rank1": 0.8115,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.1677,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.0847,
+     "tier": 1
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.1677,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.0739,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.1677,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 7,
+     "p_rank1": 0.023,
+     "tier": 1
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.1677,
+     "published_rank": 5,
+     "rank_lo": 2,
+     "rank_hi": 8,
+     "p_rank1": 0.0029,
+     "tier": 2
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.1677,
+     "published_rank": 6,
+     "rank_lo": 2,
+     "rank_hi": 8,
+     "p_rank1": 0.0035,
+     "tier": 2
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.1677,
+     "published_rank": 7,
+     "rank_lo": 3,
+     "rank_hi": 8,
+     "p_rank1": 0.0006,
+     "tier": 2
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.1677,
+     "published_rank": 8,
+     "rank_lo": 5,
+     "rank_hi": 9,
+     "p_rank1": 0.0001,
+     "tier": 2
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.1677,
+     "published_rank": 9,
+     "rank_lo": 8,
+     "rank_hi": 9,
+     "p_rank1": 0.0,
+     "tier": 3
+    }
+   ],
+   "n_rank_interval_width_ge3": 8,
+   "top_set": [
+    "AdapterShadow",
+    "SILT",
+    "TICA"
+   ],
+   "top_p_rank1": 0.8115,
+   "top_tier_size": 4
+  },
+  "ISTD|recent|seed_rel": {
+   "n_methods": 9,
+   "n_tiers": 5,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.0563,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 1,
+     "p_rank1": 0.9987,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.0759,
+     "published_rank": 2,
+     "rank_lo": 2,
+     "rank_hi": 4,
+     "p_rank1": 0.0009,
+     "tier": 2
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.0766,
+     "published_rank": 3,
+     "rank_lo": 2,
+     "rank_hi": 4,
+     "p_rank1": 0.0004,
+     "tier": 2
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.0831,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 6,
+     "p_rank1": 0.0,
+     "tier": 2
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.0936,
+     "published_rank": 5,
+     "rank_lo": 4,
+     "rank_hi": 7,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.0943,
+     "published_rank": 6,
+     "rank_lo": 4,
+     "rank_hi": 7,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.1015,
+     "published_rank": 7,
+     "rank_lo": 5,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.1126,
+     "published_rank": 8,
+     "rank_lo": 6,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.142,
+     "published_rank": 9,
+     "rank_lo": 9,
+     "rank_hi": 9,
+     "p_rank1": 0.0,
+     "tier": 5
+    }
+   ],
+   "n_rank_interval_width_ge3": 7,
+   "top_set": [
+    "AdapterShadow"
+   ],
+   "top_p_rank1": 0.9987,
+   "top_tier_size": 1
+  },
+  "ISTD|recent|beyond": {
+   "n_methods": 9,
+   "n_tiers": 2,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 0.86,
+     "sigma": 0.3722,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.4657,
+     "tier": 1
+    },
+    {
+     "method": "SILT",
+     "year": 2023,
+     "ber": 1.16,
+     "sigma": 0.3722,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.1573,
+     "tier": 1
+    },
+    {
+     "method": "TICA",
+     "year": 2024,
+     "ber": 1.17,
+     "sigma": 0.3722,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.149,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 1.27,
+     "sigma": 0.3722,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.1026,
+     "tier": 1
+    },
+    {
+     "method": "SAM-Adapter",
+     "year": 2023,
+     "ber": 1.43,
+     "sigma": 0.3722,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 9,
+     "p_rank1": 0.0453,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 1.44,
+     "sigma": 0.3722,
+     "published_rank": 6,
+     "rank_lo": 1,
+     "rank_hi": 9,
+     "p_rank1": 0.0454,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 1.55,
+     "sigma": 0.3722,
+     "published_rank": 7,
+     "rank_lo": 2,
+     "rank_hi": 9,
+     "p_rank1": 0.0249,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 1.72,
+     "sigma": 0.3722,
+     "published_rank": 8,
+     "rank_lo": 2,
+     "rank_hi": 9,
+     "p_rank1": 0.0095,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 2.17,
+     "sigma": 0.3722,
+     "published_rank": 9,
+     "rank_lo": 5,
+     "rank_hi": 9,
+     "p_rank1": 0.0003,
+     "tier": 2
+    }
+   ],
+   "n_rank_interval_width_ge3": 9,
+   "top_set": [
+    "AdapterShadow",
+    "SILT",
+    "TICA",
+    "SDDNet",
+    "SAM-Adapter",
+    "SDCM"
+   ],
+   "top_p_rank1": 0.4657,
+   "top_tier_size": 8
+  },
+  "SBU|all|seed_abs": {
+   "n_methods": 12,
+   "n_tiers": 5,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.191,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 5,
+     "p_rank1": 0.4066,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.191,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.3392,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.191,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.1012,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.191,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.1035,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.191,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.0386,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.191,
+     "published_rank": 6,
+     "rank_lo": 2,
+     "rank_hi": 7,
+     "p_rank1": 0.0107,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.191,
+     "published_rank": 7,
+     "rank_lo": 5,
+     "rank_hi": 8,
+     "p_rank1": 0.0002,
+     "tier": 2
+    },
+    {
+     "method": "BDRAR",
+     "year": 2018,
+     "ber": 3.64,
+     "sigma": 0.191,
+     "published_rank": 8,
+     "rank_lo": 6,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 2
+    },
+    {
+     "method": "A+D Net",
+     "year": 2018,
+     "ber": 5.4,
+     "sigma": 0.191,
+     "published_rank": 9,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "DSC",
+     "year": 2018,
+     "ber": 5.59,
+     "sigma": 0.191,
+     "published_rank": 10,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 8.14,
+     "sigma": 0.191,
+     "published_rank": 11,
+     "rank_lo": 11,
+     "rank_hi": 11,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "scGAN",
+     "year": 2017,
+     "ber": 9.1,
+     "sigma": 0.191,
+     "published_rank": 12,
+     "rank_lo": 12,
+     "rank_hi": 12,
+     "p_rank1": 0.0,
+     "tier": 5
+    }
+   ],
+   "n_rank_interval_width_ge3": 8,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow",
+    "SDCM",
+    "SDDNet",
+    "FDRNet"
+   ],
+   "top_p_rank1": 0.4066,
+   "top_tier_size": 6
+  },
+  "SBU|all|seed_rel": {
+   "n_methods": 12,
+   "n_tiers": 6,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.0786,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 3,
+     "p_rank1": 0.5843,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.0794,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 4,
+     "p_rank1": 0.3816,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.084,
+     "published_rank": 3,
+     "rank_lo": 2,
+     "rank_hi": 5,
+     "p_rank1": 0.0165,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.084,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 5,
+     "p_rank1": 0.0168,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.0869,
+     "published_rank": 5,
+     "rank_lo": 3,
+     "rank_hi": 6,
+     "p_rank1": 0.0008,
+     "tier": 2
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.09,
+     "published_rank": 6,
+     "rank_lo": 4,
+     "rank_hi": 6,
+     "p_rank1": 0.0001,
+     "tier": 2
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.0986,
+     "published_rank": 7,
+     "rank_lo": 7,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "BDRAR",
+     "year": 2018,
+     "ber": 3.64,
+     "sigma": 0.104,
+     "published_rank": 8,
+     "rank_lo": 7,
+     "rank_hi": 8,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "A+D Net",
+     "year": 2018,
+     "ber": 5.4,
+     "sigma": 0.1543,
+     "published_rank": 9,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "DSC",
+     "year": 2018,
+     "ber": 5.59,
+     "sigma": 0.1597,
+     "published_rank": 10,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 8.14,
+     "sigma": 0.2326,
+     "published_rank": 11,
+     "rank_lo": 11,
+     "rank_hi": 11,
+     "p_rank1": 0.0,
+     "tier": 5
+    },
+    {
+     "method": "scGAN",
+     "year": 2017,
+     "ber": 9.1,
+     "sigma": 0.26,
+     "published_rank": 12,
+     "rank_lo": 12,
+     "rank_hi": 12,
+     "p_rank1": 0.0,
+     "tier": 6
+    }
+   ],
+   "n_rank_interval_width_ge3": 6,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow"
+   ],
+   "top_p_rank1": 0.5843,
+   "top_tier_size": 4
+  },
+  "SBU|all|beyond": {
+   "n_methods": 12,
+   "n_tiers": 5,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.2936,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.3336,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.2936,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.2927,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.2936,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.1308,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.2936,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.131,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.2936,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.0725,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.2936,
+     "published_rank": 6,
+     "rank_lo": 1,
+     "rank_hi": 8,
+     "p_rank1": 0.0353,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.2936,
+     "published_rank": 7,
+     "rank_lo": 3,
+     "rank_hi": 8,
+     "p_rank1": 0.0036,
+     "tier": 1
+    },
+    {
+     "method": "BDRAR",
+     "year": 2018,
+     "ber": 3.64,
+     "sigma": 0.2936,
+     "published_rank": 8,
+     "rank_lo": 5,
+     "rank_hi": 8,
+     "p_rank1": 0.0006,
+     "tier": 2
+    },
+    {
+     "method": "A+D Net",
+     "year": 2018,
+     "ber": 5.4,
+     "sigma": 0.2936,
+     "published_rank": 9,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "DSC",
+     "year": 2018,
+     "ber": 5.59,
+     "sigma": 0.2936,
+     "published_rank": 10,
+     "rank_lo": 9,
+     "rank_hi": 10,
+     "p_rank1": 0.0,
+     "tier": 3
+    },
+    {
+     "method": "ST-CGAN",
+     "year": 2018,
+     "ber": 8.14,
+     "sigma": 0.2936,
+     "published_rank": 11,
+     "rank_lo": 11,
+     "rank_hi": 11,
+     "p_rank1": 0.0,
+     "tier": 4
+    },
+    {
+     "method": "scGAN",
+     "year": 2017,
+     "ber": 9.1,
+     "sigma": 0.2936,
+     "published_rank": 12,
+     "rank_lo": 12,
+     "rank_hi": 12,
+     "p_rank1": 0.0,
+     "tier": 5
+    }
+   ],
+   "n_rank_interval_width_ge3": 8,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow",
+    "SDCM",
+    "SDDNet",
+    "FDRNet",
+    "MTMT-Net"
+   ],
+   "top_p_rank1": 0.3336,
+   "top_tier_size": 7
+  },
+  "SBU|recent|seed_abs": {
+   "n_methods": 7,
+   "n_tiers": 2,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.191,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 5,
+     "p_rank1": 0.4118,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.191,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.3387,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.191,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.0994,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.191,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.096,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.191,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.0413,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.191,
+     "published_rank": 6,
+     "rank_lo": 2,
+     "rank_hi": 7,
+     "p_rank1": 0.0126,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.191,
+     "published_rank": 7,
+     "rank_lo": 5,
+     "rank_hi": 7,
+     "p_rank1": 0.0001,
+     "tier": 2
+    }
+   ],
+   "n_rank_interval_width_ge3": 7,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow",
+    "SDCM",
+    "SDDNet",
+    "FDRNet"
+   ],
+   "top_p_rank1": 0.4118,
+   "top_tier_size": 6
+  },
+  "SBU|recent|seed_rel": {
+   "n_methods": 7,
+   "n_tiers": 3,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.0786,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 3,
+     "p_rank1": 0.5797,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.0794,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 4,
+     "p_rank1": 0.384,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.084,
+     "published_rank": 3,
+     "rank_lo": 2,
+     "rank_hi": 5,
+     "p_rank1": 0.0169,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.084,
+     "published_rank": 4,
+     "rank_lo": 2,
+     "rank_hi": 5,
+     "p_rank1": 0.0185,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.0869,
+     "published_rank": 5,
+     "rank_lo": 3,
+     "rank_hi": 6,
+     "p_rank1": 0.001,
+     "tier": 2
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.09,
+     "published_rank": 6,
+     "rank_lo": 4,
+     "rank_hi": 6,
+     "p_rank1": 0.0,
+     "tier": 2
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.0986,
+     "published_rank": 7,
+     "rank_lo": 7,
+     "rank_hi": 7,
+     "p_rank1": 0.0,
+     "tier": 3
+    }
+   ],
+   "n_rank_interval_width_ge3": 6,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow"
+   ],
+   "top_p_rank1": 0.5797,
+   "top_tier_size": 4
+  },
+  "SBU|recent|beyond": {
+   "n_methods": 7,
+   "n_tiers": 1,
+   "rows": [
+    {
+     "method": "AdapterShadow",
+     "year": 2023,
+     "ber": 2.75,
+     "sigma": 0.2936,
+     "published_rank": 1,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.3311,
+     "tier": 1
+    },
+    {
+     "method": "SwinShadow",
+     "year": 2024,
+     "ber": 2.78,
+     "sigma": 0.2936,
+     "published_rank": 2,
+     "rank_lo": 1,
+     "rank_hi": 6,
+     "p_rank1": 0.2891,
+     "tier": 1
+    },
+    {
+     "method": "SDCM",
+     "year": 2022,
+     "ber": 2.94,
+     "sigma": 0.2936,
+     "published_rank": 3,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.1333,
+     "tier": 1
+    },
+    {
+     "method": "SDDNet",
+     "year": 2023,
+     "ber": 2.94,
+     "sigma": 0.2936,
+     "published_rank": 4,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.1315,
+     "tier": 1
+    },
+    {
+     "method": "FDRNet",
+     "year": 2021,
+     "ber": 3.04,
+     "sigma": 0.2936,
+     "published_rank": 5,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.0759,
+     "tier": 1
+    },
+    {
+     "method": "MTMT-Net",
+     "year": 2020,
+     "ber": 3.15,
+     "sigma": 0.2936,
+     "published_rank": 6,
+     "rank_lo": 1,
+     "rank_hi": 7,
+     "p_rank1": 0.0355,
+     "tier": 1
+    },
+    {
+     "method": "DSD",
+     "year": 2019,
+     "ber": 3.45,
+     "sigma": 0.2936,
+     "published_rank": 7,
+     "rank_lo": 3,
+     "rank_hi": 7,
+     "p_rank1": 0.0037,
+     "tier": 1
+    }
+   ],
+   "n_rank_interval_width_ge3": 7,
+   "top_set": [
+    "AdapterShadow",
+    "SwinShadow",
+    "SDCM",
+    "SDDNet",
+    "FDRNet",
+    "MTMT-Net"
+   ],
+   "top_p_rank1": 0.3311,
+   "top_tier_size": 7
+  }
+ }
+}

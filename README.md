@@ -16,6 +16,8 @@ Every number in the paper is produced from the files in this repository by `code
 | `code/make_rules_diagram.py` | Diagram of the three selection rules (Figure 1) |
 | `code/make_appendix_tables.py` | Appendix table of phase-2 settings, validation scenes and kept epochs, read from the retrain result files |
 | `code/sbu_testnew_analysis.py` | Re-scores the development-sequence checkpoints on the relabelled SBU test set |
+| `code/rank_intervals.py` | Noise-aware ranking: 95% rank intervals, probability of ranking first and tiers for the published ISTD and SBU results, under three noise models |
+| `code/make_rank_figure.py` | Figure of the noise-aware rank intervals and tiers |
 | `code/make_numbers.py` | Writes every number used in the paper, with its source file and field (`paper/numbers.tsv`) |
 | `tool/` | `bercheck`, a pip-installable package: selection rules, scene-bootstrap intervals, validation–test curve agreement, rank stability, minimum detectable difference and a filled-in reporting checklist from per-image, per-epoch counts (`pip install ./tool`) |
 | `code/check_numbers.py` | Fails if a result-like number is typed into the manuscript instead of generated |

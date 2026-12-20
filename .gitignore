@@ -24,6 +24,8 @@ paper/figures/*
 !paper/figures/fig_sddnet_epochs.png
 !paper/figures/fig_rules.pdf
 !paper/figures/fig_rules.png
+!paper/figures/fig_rank_intervals.pdf
+!paper/figures/fig_rank_intervals.png
 
 # submission notes name the authors: never publish
 submission_form.md
